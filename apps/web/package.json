@@ -119,7 +119,7 @@
     "moment": "^2.30.1",
     "monaco-editor": "^0.33.0",
     "mongoose": "^6.3.5",
-    "mysql2": "^3.10.1",
+    "mysql2": "^3.25.0",
     "next": "^12.3.0",
     "next-i18next": "^15.3.0",
     "next-seo": "^5.4.0",
