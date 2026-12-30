@@ -50,7 +50,7 @@
     "rrweb": "^2.0.0-alpha.4",
     "rrweb-player": "^1.0.0-alpha.4",
     "ts-node": "^10.9.2",
-    "ua-parser-js": "^1.0.39"
+    "ua-parser-js": "^1.0.42"
   },
   "devDependencies": {
     "@types/node": "^20",
